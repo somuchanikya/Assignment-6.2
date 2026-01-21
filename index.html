@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Multiplication Table</h2>
+    <h1>Enter a Number:</h1>
+    <input type="number" id="num" placeholder="Enter a number">
+    <br><br>
+    <button onclick="printTable()">Print Table</button>
+    <p id="result"></p>
+    <script>
+        function printTable() {
+            let userNum = document.getElementById("num").value;
+            let resultText = "";
+            if (userNum === "") {
+                document.getElementById("result").innerHTML = "Please enter a number";
+                return;
+            }
+            for (let i = 1; i <= 10; i++) {
+                resultText += userNum + " x " + i + " = " + (userNum * i) + "<br>";
+            }
+            document.getElementById("result").innerHTML = resultText;
+        }
+    </script>
+</body>
+</html>
